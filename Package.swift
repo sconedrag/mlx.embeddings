@@ -11,11 +11,11 @@ let package = Package(
       targets: ["mlx_embeddings"])
   ],
   dependencies: [
-    .package(url: "https://github.com/ml-explore/mlx-swift", .upToNextMinor(from: "0.25.4")),
+    .package(url: "https://github.com/ml-explore/mlx-swift", .upToNextMajor(from: "0.29.1")),
     .package(
         url: "https://github.com/huggingface/swift-transformers", .upToNextMinor(from: "1.1.0")
     ),
-    .package(url: "https://github.com/ml-explore/mlx-swift-examples/", branch: "main"),
+    .package(url: "https://github.com/ml-explore/mlx-swift-lm", .upToNextMajor(from: "2.29.2")),
 
   ],
   targets: [
@@ -28,7 +28,7 @@ let package = Package(
         .product(name: "MLXOptimizers", package: "mlx-swift"),
         .product(name: "MLXRandom", package: "mlx-swift"),
         .product(name: "MLXLinalg", package: "mlx-swift"),
-        .product(name: "MLXLMCommon", package: "mlx-swift-examples"),
+        .product(name: "MLXLMCommon", package: "mlx-swift-lm"),
         .product(name: "Transformers", package: "swift-transformers"),
       ]),
     .testTarget(
