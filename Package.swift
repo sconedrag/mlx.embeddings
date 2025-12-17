@@ -13,7 +13,7 @@ let package = Package(
   dependencies: [
     .package(url: "https://github.com/ml-explore/mlx-swift", .upToNextMinor(from: "0.25.4")),
     .package(
-        url: "https://github.com/huggingface/swift-transformers", .upToNextMinor(from: "0.1.21")
+        url: "https://github.com/huggingface/swift-transformers", .upToNextMinor(from: "1.1.0")
     ),
     .package(url: "https://github.com/ml-explore/mlx-swift-examples/", branch: "main"),
 
