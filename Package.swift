@@ -4,7 +4,7 @@ import PackageDescription
 
 let package = Package(
   name: "mlx_embeddings",
-  platforms: [.macOS(.v14), .iOS(.v16)],
+  platforms: [.macOS(.v14), .iOS(.v17)],
   products: [
     .library(
       name: "mlx_embeddings",
