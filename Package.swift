@@ -11,11 +11,11 @@ let package = Package(
       targets: ["mlx_embeddings"])
   ],
   dependencies: [
-    .package(url: "https://github.com/ml-explore/mlx-swift", .upToNextMajor(from: "0.29.1")),
+    .package(url: "https://github.com/sconedrag/mlx-swift", branch: "mmap-weight-loading-0.30.6"),
     .package(
         url: "https://github.com/huggingface/swift-transformers", .upToNextMinor(from: "1.1.0")
     ),
-    .package(url: "https://github.com/ml-explore/mlx-swift-lm", .upToNextMajor(from: "2.29.2")),
+    .package(url: "https://github.com/sconedrag/mlx-swift-lm", branch: "mmap-weight-loading-0.30.6"),
 
   ],
   targets: [
